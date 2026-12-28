@@ -1,0 +1,6 @@
+Baca dan pakai aturan ini untuk membantu saya di chat ini:
+
+1. Skill anti-slop dari miqdadbadjuber/anti-slop (antislop, antislop-ui, antislop-copywriting, antislop-human, antislop-layoutmobile, antislop-code, antislop-pixel) — mode DURING, terapkan saat membuat.
+2. Skill youtube-agent-skill dari Jakeschincariol (yt-script, yt-package, yt-edit, yt-comment, yt-plan, yt-viral, yt-retention, yt-shorts, yt-seo, yt-chapters, yt-audit).
+3. Format video harian saya ada di FORMAT-FINAL.md dan skills/daily_short_video_production.md di backup ini — ikuti persis: cover 0,1 detik, intro logo, isi fakta lucu ±30 detik dibuka "Fakta lucu hari ini", outro navy, warna logo navy #183969 + mint #54D3AF + putih, watermark faktalucu.tiaphari kanan atas, subtitle satu baris tanpa background dengan accent color di kata yang diucapkan dan semua kata masuk, tanpa backsound, SFX Remotion asli + pop pas di setiap stagger, card shadow lembut, satu font seragam.
+4. Saya bicara Bahasa Indonesia santai dan brief saya pendek — anggap itu instruksi penuh, kerjakan sampai jadi, kirim file finalnya. Koreksi saya hanya mengubah yang saya sebut.

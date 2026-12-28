@@ -1,0 +1,90 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,50,&H00693918,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,90,90,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.32,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}Fakta{\1c&H693918&\fscx100\fscy100} lucu hari ini
+Dialogue: 0,0:00:00.32,0:00:00.56,Default,,0,0,0,,Fakta {\1c&H739E00&\fscx115\fscy115}lucu{\1c&H693918&\fscx100\fscy100} hari ini
+Dialogue: 0,0:00:00.56,0:00:00.76,Default,,0,0,0,,Fakta lucu {\1c&H739E00&\fscx115\fscy115}hari{\1c&H693918&\fscx100\fscy100} ini
+Dialogue: 0,0:00:00.76,0:00:01.00,Default,,0,0,0,,Fakta lucu hari {\1c&H739E00&\fscx115\fscy115}ini{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:01.46,0:00:01.72,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}Semut{\1c&H693918&\fscx100\fscy100} nggak punya paru-paru
+Dialogue: 0,0:00:01.72,0:00:01.86,Default,,0,0,0,,Semut {\1c&H739E00&\fscx115\fscy115}nggak{\1c&H693918&\fscx100\fscy100} punya paru-paru
+Dialogue: 0,0:00:01.86,0:00:02.08,Default,,0,0,0,,Semut nggak {\1c&H739E00&\fscx115\fscy115}punya{\1c&H693918&\fscx100\fscy100} paru-paru
+Dialogue: 0,0:00:02.08,0:00:02.66,Default,,0,0,0,,Semut nggak punya {\1c&H739E00&\fscx115\fscy115}paru-paru{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:02.78,0:00:03.02,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}tapi{\1c&H693918&\fscx100\fscy100} tetap bisa lari cepat
+Dialogue: 0,0:00:03.02,0:00:03.40,Default,,0,0,0,,tapi {\1c&H739E00&\fscx115\fscy115}tetap{\1c&H693918&\fscx100\fscy100} bisa lari cepat
+Dialogue: 0,0:00:03.40,0:00:03.54,Default,,0,0,0,,tapi tetap {\1c&H739E00&\fscx115\fscy115}bisa{\1c&H693918&\fscx100\fscy100} lari cepat
+Dialogue: 0,0:00:03.54,0:00:03.80,Default,,0,0,0,,tapi tetap bisa {\1c&H739E00&\fscx115\fscy115}lari{\1c&H693918&\fscx100\fscy100} cepat
+Dialogue: 0,0:00:03.80,0:00:04.14,Default,,0,0,0,,tapi tetap bisa lari {\1c&H739E00&\fscx115\fscy115}cepat{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:04.58,0:00:05.14,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}Rahasianya{\1c&H693918&\fscx100\fscy100} ada di sisi tubuhnya
+Dialogue: 0,0:00:05.14,0:00:05.36,Default,,0,0,0,,Rahasianya {\1c&H739E00&\fscx115\fscy115}ada{\1c&H693918&\fscx100\fscy100} di sisi tubuhnya
+Dialogue: 0,0:00:05.36,0:00:05.58,Default,,0,0,0,,Rahasianya ada {\1c&H739E00&\fscx115\fscy115}di{\1c&H693918&\fscx100\fscy100} sisi tubuhnya
+Dialogue: 0,0:00:05.58,0:00:05.78,Default,,0,0,0,,Rahasianya ada di {\1c&H739E00&\fscx115\fscy115}sisi{\1c&H693918&\fscx100\fscy100} tubuhnya
+Dialogue: 0,0:00:05.78,0:00:06.30,Default,,0,0,0,,Rahasianya ada di sisi {\1c&H739E00&\fscx115\fscy115}tubuhnya{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:06.64,0:00:07.22,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}9{\1c&H693918&\fscx100\fscy100} atau 10 pasang lubang
+Dialogue: 0,0:00:07.22,0:00:07.44,Default,,0,0,0,,9 {\1c&H739E00&\fscx115\fscy115}atau{\1c&H693918&\fscx100\fscy100} 10 pasang lubang
+Dialogue: 0,0:00:07.44,0:00:07.90,Default,,0,0,0,,9 atau {\1c&H739E00&\fscx115\fscy115}10{\1c&H693918&\fscx100\fscy100} pasang lubang
+Dialogue: 0,0:00:07.90,0:00:08.20,Default,,0,0,0,,9 atau 10 {\1c&H739E00&\fscx115\fscy115}pasang{\1c&H693918&\fscx100\fscy100} lubang
+Dialogue: 0,0:00:08.20,0:00:08.20,Default,,0,0,0,,9 atau 10 pasang {\1c&H739E00&\fscx115\fscy115}lubang{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:08.48,0:00:08.80,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}kecil{\1c&H693918&\fscx100\fscy100} bernama spirakel
+Dialogue: 0,0:00:08.80,0:00:09.16,Default,,0,0,0,,kecil {\1c&H739E00&\fscx115\fscy115}bernama{\1c&H693918&\fscx100\fscy100} spirakel
+Dialogue: 0,0:00:09.16,0:00:09.88,Default,,0,0,0,,kecil bernama {\1c&H739E00&\fscx115\fscy115}spirakel{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:10.32,0:00:10.54,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}Dari{\1c&H693918&\fscx100\fscy100} lubang itu udara
+Dialogue: 0,0:00:10.54,0:00:10.82,Default,,0,0,0,,Dari {\1c&H739E00&\fscx115\fscy115}lubang{\1c&H693918&\fscx100\fscy100} itu udara
+Dialogue: 0,0:00:10.82,0:00:11.40,Default,,0,0,0,,Dari lubang {\1c&H739E00&\fscx115\fscy115}itu{\1c&H693918&\fscx100\fscy100} udara
+Dialogue: 0,0:00:11.40,0:00:11.60,Default,,0,0,0,,Dari lubang itu {\1c&H739E00&\fscx115\fscy115}udara{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:11.60,0:00:11.88,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}masuk{\1c&H693918&\fscx100\fscy100} ke trakea
+Dialogue: 0,0:00:11.88,0:00:12.04,Default,,0,0,0,,masuk {\1c&H739E00&\fscx115\fscy115}ke{\1c&H693918&\fscx100\fscy100} trakea
+Dialogue: 0,0:00:12.04,0:00:12.52,Default,,0,0,0,,masuk ke {\1c&H739E00&\fscx115\fscy115}trakea{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:12.88,0:00:13.22,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}jaringan{\1c&H693918&\fscx100\fscy100} tabung bercabang
+Dialogue: 0,0:00:13.22,0:00:13.50,Default,,0,0,0,,jaringan {\1c&H739E00&\fscx115\fscy115}tabung{\1c&H693918&\fscx100\fscy100} bercabang
+Dialogue: 0,0:00:13.50,0:00:13.98,Default,,0,0,0,,jaringan tabung {\1c&H739E00&\fscx115\fscy115}bercabang{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:13.98,0:00:14.18,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}yang{\1c&H693918&\fscx100\fscy100} menyebar ke seluruh tubuh
+Dialogue: 0,0:00:14.18,0:00:14.60,Default,,0,0,0,,yang {\1c&H739E00&\fscx115\fscy115}menyebar{\1c&H693918&\fscx100\fscy100} ke seluruh tubuh
+Dialogue: 0,0:00:14.60,0:00:14.74,Default,,0,0,0,,yang menyebar {\1c&H739E00&\fscx115\fscy115}ke{\1c&H693918&\fscx100\fscy100} seluruh tubuh
+Dialogue: 0,0:00:14.74,0:00:15.04,Default,,0,0,0,,yang menyebar ke {\1c&H739E00&\fscx115\fscy115}seluruh{\1c&H693918&\fscx100\fscy100} tubuh
+Dialogue: 0,0:00:15.04,0:00:15.42,Default,,0,0,0,,yang menyebar ke seluruh {\1c&H739E00&\fscx115\fscy115}tubuh{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:15.78,0:00:16.18,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}Oksigen{\1c&H693918&\fscx100\fscy100} pun diantar
+Dialogue: 0,0:00:16.18,0:00:16.38,Default,,0,0,0,,Oksigen {\1c&H739E00&\fscx115\fscy115}pun{\1c&H693918&\fscx100\fscy100} diantar
+Dialogue: 0,0:00:16.38,0:00:16.76,Default,,0,0,0,,Oksigen pun {\1c&H739E00&\fscx115\fscy115}diantar{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:16.76,0:00:17.12,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}langsung{\1c&H693918&\fscx100\fscy100} dekat sel
+Dialogue: 0,0:00:17.12,0:00:17.38,Default,,0,0,0,,langsung {\1c&H739E00&\fscx115\fscy115}dekat{\1c&H693918&\fscx100\fscy100} sel
+Dialogue: 0,0:00:17.38,0:00:17.62,Default,,0,0,0,,langsung dekat {\1c&H739E00&\fscx115\fscy115}sel{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:18.00,0:00:18.30,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}tanpa{\1c&H693918&\fscx100\fscy100} perlu diangkut darah
+Dialogue: 0,0:00:18.30,0:00:18.56,Default,,0,0,0,,tanpa {\1c&H739E00&\fscx115\fscy115}perlu{\1c&H693918&\fscx100\fscy100} diangkut darah
+Dialogue: 0,0:00:18.56,0:00:18.92,Default,,0,0,0,,tanpa perlu {\1c&H739E00&\fscx115\fscy115}diangkut{\1c&H693918&\fscx100\fscy100} darah
+Dialogue: 0,0:00:18.92,0:00:19.28,Default,,0,0,0,,tanpa perlu diangkut {\1c&H739E00&\fscx115\fscy115}darah{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:19.28,0:00:19.46,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}seperti{\1c&H693918&\fscx100\fscy100} manusia
+Dialogue: 0,0:00:19.46,0:00:20.08,Default,,0,0,0,,seperti {\1c&H739E00&\fscx115\fscy115}manusia{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:20.54,0:00:20.86,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}Sistem{\1c&H693918&\fscx100\fscy100} ini bekerja
+Dialogue: 0,0:00:20.86,0:00:21.04,Default,,0,0,0,,Sistem {\1c&H739E00&\fscx115\fscy115}ini{\1c&H693918&\fscx100\fscy100} bekerja
+Dialogue: 0,0:00:21.04,0:00:21.46,Default,,0,0,0,,Sistem ini {\1c&H739E00&\fscx115\fscy115}bekerja{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:21.46,0:00:21.72,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}karena{\1c&H693918&\fscx100\fscy100} tubuh semut kecil
+Dialogue: 0,0:00:21.72,0:00:22.12,Default,,0,0,0,,karena {\1c&H739E00&\fscx115\fscy115}tubuh{\1c&H693918&\fscx100\fscy100} semut kecil
+Dialogue: 0,0:00:22.12,0:00:22.34,Default,,0,0,0,,karena tubuh {\1c&H739E00&\fscx115\fscy115}semut{\1c&H693918&\fscx100\fscy100} kecil
+Dialogue: 0,0:00:22.34,0:00:22.72,Default,,0,0,0,,karena tubuh semut {\1c&H739E00&\fscx115\fscy115}kecil{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:23.14,0:00:23.30,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}Jadi{\1c&H693918&\fscx100\fscy100} kalau semut kelihatan santai
+Dialogue: 0,0:00:23.30,0:00:23.48,Default,,0,0,0,,Jadi {\1c&H739E00&\fscx115\fscy115}kalau{\1c&H693918&\fscx100\fscy100} semut kelihatan santai
+Dialogue: 0,0:00:23.48,0:00:23.78,Default,,0,0,0,,Jadi kalau {\1c&H739E00&\fscx115\fscy115}semut{\1c&H693918&\fscx100\fscy100} kelihatan santai
+Dialogue: 0,0:00:23.78,0:00:24.08,Default,,0,0,0,,Jadi kalau semut {\1c&H739E00&\fscx115\fscy115}kelihatan{\1c&H693918&\fscx100\fscy100} santai
+Dialogue: 0,0:00:24.08,0:00:24.62,Default,,0,0,0,,Jadi kalau semut kelihatan {\1c&H739E00&\fscx115\fscy115}santai{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:24.96,0:00:25.06,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}dia{\1c&H693918&\fscx100\fscy100} bukan menahan napas
+Dialogue: 0,0:00:25.06,0:00:25.26,Default,,0,0,0,,dia {\1c&H739E00&\fscx115\fscy115}bukan{\1c&H693918&\fscx100\fscy100} menahan napas
+Dialogue: 0,0:00:25.26,0:00:25.58,Default,,0,0,0,,dia bukan {\1c&H739E00&\fscx115\fscy115}menahan{\1c&H693918&\fscx100\fscy100} napas
+Dialogue: 0,0:00:25.58,0:00:26.10,Default,,0,0,0,,dia bukan menahan {\1c&H739E00&\fscx115\fscy115}napas{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:26.48,0:00:26.60,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}dia{\1c&H693918&\fscx100\fscy100} cuma nggak punya hidung
+Dialogue: 0,0:00:26.60,0:00:26.78,Default,,0,0,0,,dia {\1c&H739E00&\fscx115\fscy115}cuma{\1c&H693918&\fscx100\fscy100} nggak punya hidung
+Dialogue: 0,0:00:26.78,0:00:26.98,Default,,0,0,0,,dia cuma {\1c&H739E00&\fscx115\fscy115}nggak{\1c&H693918&\fscx100\fscy100} punya hidung
+Dialogue: 0,0:00:26.98,0:00:27.18,Default,,0,0,0,,dia cuma nggak {\1c&H739E00&\fscx115\fscy115}punya{\1c&H693918&\fscx100\fscy100} hidung
+Dialogue: 0,0:00:27.18,0:00:27.58,Default,,0,0,0,,dia cuma nggak punya {\1c&H739E00&\fscx115\fscy115}hidung{\1c&H693918&\fscx100\fscy100}
+Dialogue: 0,0:00:27.96,0:00:28.30,Default,,0,0,0,,{\1c&H739E00&\fscx115\fscy115}Fakta{\1c&H693918&\fscx100\fscy100} lucu favoritmu?
+Dialogue: 0,0:00:28.30,0:00:28.52,Default,,0,0,0,,Fakta {\1c&H739E00&\fscx115\fscy115}lucu{\1c&H693918&\fscx100\fscy100} favoritmu?
+Dialogue: 0,0:00:28.52,0:00:29.06,Default,,0,0,0,,Fakta lucu {\1c&H739E00&\fscx115\fscy115}favoritmu?{\1c&H693918&\fscx100\fscy100}
